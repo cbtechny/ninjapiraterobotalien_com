@@ -22,11 +22,12 @@ const pages=['/','/devlog/index.html','/about/index.html','/devlogs/posts/001.ht
    if(url==='/'){
     assert.equal(await p.locator('.demo-card h3').first().textContent(),'Draw an Ace \u2192 +1 Coin');
     assert.equal(await p.locator('.demo-card h3').nth(1).textContent(),'Draw a 6 \u2192 restore 1 HP');
-    assert.equal(await p.locator('#pampa-explanation').textContent(),'Pampa\u2019s 6 restores 1 HP when he needs it. Here he\u2019s already full, so the Lucky triggers but adds no health.');
-    assert.equal(await p.locator('.hero-intro .platform-note').textContent(),'In development \u00b7 Planned for Google Play and Amazon Fire tablets.');
-    assert.equal(await p.locator('a[href="#luckys"]').textContent(),'See the potatoes get Lucky \u2193');
-    assert((await p.locator('#luckys').textContent()).includes('Suits don\u2019t. Your rival has a Lucky too\u2014and'));
-    assert.equal(await p.locator('.hero-intro .btn-group a').first().textContent(),'Follow on Threads');
+    assert.equal(await p.locator('#pampa-explanation').textContent(),'Pampa\u2019s 6 restores 1 HP when he needs it. At full health, it restores nothing.');
+    assert.equal(await p.locator('.hero-intro .platform-note').textContent(),'In development for Android.');
+    assert.equal(await p.locator('.gameplay-coming, #latest-intel-list').count(),0);
+    assert(!/Amazon Fire/i.test(await p.locator('main').innerText()));
+    assert.equal(await p.locator('#luckys [data-video-player]').count(),0);
+    assert.equal(await p.locator('#primary-game-action').textContent(),'Watch Gameplay');
     if(width<=768){
      const toggle=p.locator('.mobile-menu-toggle');const nav=p.locator('.main-nav');
      assert.equal(await toggle.getAttribute('aria-expanded'),'false');assert(await nav.evaluate(n=>n.inert));
@@ -38,8 +39,8 @@ const pages=['/','/devlog/index.html','/about/index.html','/devlogs/posts/001.ht
      await p.keyboard.press('Escape');
      await toggle.focus();await p.screenshot({path:`${output}/focus-${width}.png`});
     }
-    await p.locator('.hero-intro .btn-secondary').focus();await p.screenshot({path:`${output}/hero-focus-${width}.png`});
-    await p.locator('.hero-intro .btn-secondary').click();assert.equal(new URL(p.url()).hash,'#how-to-play');
+    await p.locator('#primary-game-action').focus();await p.screenshot({path:`${output}/hero-focus-${width}.png`});
+    await p.locator('#primary-game-action').click();assert.equal(new URL(p.url()).hash,'#gameplay-video');
    }
    if(url.includes('gallery')){
     const images=p.locator('.gallery-item:has(img)');assert.equal(await images.count(),2);

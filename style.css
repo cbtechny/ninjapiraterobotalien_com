@@ -614,7 +614,7 @@ body.devlog-hub-page .devlog-featured-section > .panel {
   }
 }
 /* Batata introduction: copy and uncropped reference-based artwork. */
-.batata-hero{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:2rem;padding:2rem 1rem}.hero-art{order:2;overflow:hidden;border:2px solid var(--border-gold);border-radius:20px;aspect-ratio:16/9}
+.batata-hero{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:2rem;padding:2rem 1rem}.hero-art{overflow:hidden;border:2px solid var(--border-gold);border-radius:20px;aspect-ratio:16/9}
 .hero-art>img{width:100%;height:100%;object-fit:contain}
 
 .hero-intro{padding:0;min-width:0}
@@ -657,7 +657,7 @@ body.devlog-hub-page .devlog-featured-section > .panel {
 .panel a:not(.btn){color:#793313}
 .panel .latest-list a{color:var(--text-primary)}
 .panel .latest-list a:hover,.panel .latest-list a:focus-visible{color:#ffd36c}
-#development .btn-group{align-items:center}
+#development .btn-group{align-items:center;margin-bottom:1rem}
 #development .btn-group>a:not(.btn){padding:.6rem 0}
 .revision-note{border-left:3px solid var(--border-gold);padding:.65rem 1rem;margin:1rem 0;font-size:.88rem}
 .fallback-nav{padding:1rem;background:#060b15}
@@ -697,9 +697,6 @@ section[id]{scroll-margin-top:110px}
 .tournament-stakes strong,.tournament-stakes span{display:block}
 .tournament-stakes span{margin-top:.3rem;font-size:.95rem}
 .studio-name-panel{min-height:240px;display:flex;flex-direction:column;justify-content:center;padding:1rem;background:#092829;border-radius:12px;border:1px solid var(--border-gold)}
-.studio-name-panel .studio-wordmark{font-family:var(--font-head);font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;letter-spacing:.04em;color:#ffd36c;margin:.5rem 0 1rem}
-.studio-name-panel p{color:var(--text-primary)}
-.studio-name-panel .kicker{color:#ffcf96}
  .about-page .panel h2,.about-page .panel h3{background:none;-webkit-text-fill-color:currentColor;color:#0f3d3e;text-shadow:none}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffd36c;outline-offset:4px}
 @media(max-width:900px){.bout-loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -712,7 +709,7 @@ section[id]{scroll-margin-top:110px}
  .roster-card .stat-chip{font-size:.75rem}.roster-card .media-frame::after{inset:5px}
  .loop-support{gap:1.25rem}.lucky-demos{gap:1.5rem}.demo-card{height:auto}
 }
-@media(max-width:430px){.bout-loop{grid-template-columns:1fr;gap:.5rem}.bout-loop li{display:grid;grid-template-columns:40px 1fr;column-gap:.75rem;padding-top:1rem}.step-number{grid-row:1/3;font-size:2rem}.bout-loop h3{margin-top:0}.bout-loop p{grid-column:2}.action-options li{grid-template-columns:4.5rem 1fr;gap:.5rem}.roster-card-body{padding:.5rem}.studio-name-panel{min-height:200px}}
+@media(max-width:430px){.bout-loop{grid-template-columns:1fr;gap:.5rem}.bout-loop li{display:grid;grid-template-columns:40px 1fr;column-gap:.75rem;padding-top:1rem}.step-number{grid-row:1/3;font-size:2rem}.bout-loop h3{margin-top:0}.bout-loop p{grid-column:2}.action-options li{grid-template-columns:4.5rem 1fr;gap:.5rem}.roster-card-body{padding:.5rem}}
 
 .about-page .grid-2>*{min-width:0}
 .about-page .panel a:not(.btn),.about-page .meta-social-handle{overflow-wrap:anywhere}
@@ -720,26 +717,21 @@ section[id]{scroll-margin-top:110px}
 .about-page .panel .btn-secondary{background:#0f3d3e;color:#f9f9f9;border-color:#0f3d3e}
 .about-page .panel .btn-secondary:hover,.about-page .panel .btn-secondary:focus-visible{background:#092829;color:#fff}
 
-.home-page .btn-primary,.about-page .btn-primary{color:#060b15}
+.home-page .btn-primary,.links-page .btn-primary{color:var(--nav-bg)}
 
 /* Marketing presentation: artwork earns attention; optional rules carry the detail. */
 .hero-intro .hero-deck{font-family:var(--font-body);font-size:clamp(1.15rem,1.8vw,1.4rem);font-weight:700;line-height:1.4;letter-spacing:0;color:var(--text-primary);max-width:24ch}
 .hero-intro .btn-group{gap:.6rem}.hero-intro .btn{font-size:.8rem;padding:.65rem .8rem}
 .home-page .section{padding:clamp(2rem,5vw,3.8rem) 0}
 .bout-loop{margin:1.5rem 0}.bout-loop p{margin-bottom:.5rem}
-.gameplay-coming{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:1.5rem;margin:1.75rem 0;border:1px solid var(--border-gold);border-radius:18px;overflow:hidden;background:#092829}
-.gameplay-coming img{width:100%;height:100%;max-height:260px;object-fit:cover}
-.gameplay-coming figcaption{padding:1.25rem 1.25rem 1.25rem 0}
-.gameplay-coming h3{color:#ffd36c;font-size:clamp(1.5rem,2.5vw,2rem)}
-.gameplay-coming a{color:#ffcf96;font-weight:700}
 .decision-details{margin-top:1rem;border:1px solid var(--border-gold);border-radius:14px;background:#092829}
 .decision-details summary{padding:1rem 1.25rem;cursor:pointer;font-weight:700;color:#ffd36c}
 .decision-details summary:focus-visible{outline:3px solid #ffd36c;outline-offset:4px;border-radius:12px}
 .rules-details{margin-top:.75rem}
-.studio-name-panel{padding:0 0 1rem;overflow:hidden}.studio-name-panel>p{margin-left:1rem;margin-right:1rem}.studio-name-panel>.kicker{margin-top:1rem}
+.studio-name-panel{min-height:0;padding:0;overflow:hidden}
 .studio-workshop{width:100%;height:auto;aspect-ratio:8/5;object-fit:contain}
-@media(max-width:900px){.batata-hero{grid-template-columns:1fr;gap:1.25rem;padding-top:1rem}.hero-art{order:0;width:100%;max-width:760px;margin:auto}.hero-intro{padding:0}.hero-intro h1{font-size:clamp(3.5rem,11vw,6rem)}.hero-intro .hero-deck{max-width:none}.hero-intro .btn{font-size:.85rem}}
-@media(max-width:600px){.gameplay-coming{grid-template-columns:1fr;gap:0}.gameplay-coming img{height:auto;max-height:none;object-fit:contain}.gameplay-coming figcaption{padding:1.25rem}.hero-intro .btn-group{flex-direction:column}.bout-loop{gap:.5rem}.home-page .roster .grid-3{gap:.75rem}}
+@media(max-width:900px){.batata-hero{grid-template-columns:1fr;gap:1.25rem;padding-top:1rem}.hero-art{width:100%;max-width:760px;margin:auto}.hero-intro{padding:0}.hero-intro h1{font-size:clamp(3.5rem,11vw,6rem)}.hero-intro .hero-deck{max-width:none}.hero-intro .btn{font-size:.85rem}}
+@media(max-width:600px){.hero-intro .btn-group{flex-direction:column}.hero-logo-title img{width:min(100%,310px)}.hero-intro .platform-note{margin:.55rem 0}.hero-intro .btn-group{margin-top:.75rem}.bout-loop{gap:.5rem}.home-page .roster .grid-3{gap:.75rem}}
 
 /* Focus and small labels remain legible on sand, teal and gradient surfaces. */
 .skip-link{position:fixed;top:1rem;left:1rem;z-index:1000;background:#fff;color:#0f3d3e;padding:.75rem 1rem;transform:translateY(-200%)}
@@ -748,7 +740,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff
 .panel .kicker,.panel h2,.panel h3{color:#0f3d3e;background:none;-webkit-text-fill-color:currentColor;text-shadow:none}
 .panel a:not(.btn){color:#0f3d3e;text-decoration:underline}
 .panel a:not(.btn):hover{color:#092829}
-.studio-name-panel .kicker{color:#ffcf96}
 .brand-sub,.kicker,.stat-chip,.hero-intro .btn{font-size:.9rem}
 .article-content{max-width:72ch}
 .article-content p{max-width:65ch}
@@ -767,3 +758,11 @@ body.devlog-hub-page .devlog-featured-banner{width:100vw;max-width:100vw}
 /* The historical gallery uses a bright inline gradient. */
 .hero .hero-content h1{color:#0f3d3e}
 .hero .hero-tagline{color:#0f3d3e;background:rgba(255,255,255,.9);padding:.5rem}
+
+/* Small, uncropped portrait preview in the existing homepage style. */
+#gameplay-video { scroll-margin-top: 7rem; }
+.gameplay-layout { display: grid; gap: 1.5rem; align-items: start; }
+.gameplay-player { width: min(100%, 20rem); }
+@media (min-width: 769px) {
+  .gameplay-layout { grid-template-columns: 1fr minmax(0, 20rem); gap: 2rem; }
+}
