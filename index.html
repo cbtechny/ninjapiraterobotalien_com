@@ -6,24 +6,24 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Batata! Spud Royale for Android | Ninja Pirate Robot Alien</title>
-  <meta name="description" content="Spud Royale is a single-player blackjack battler in development for Android. Play against the Dealer and spend your Coins to knock out the other potato.">
+  <meta name="description" content="Play the hand. Outlast the potato. Watch Ace battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
   <link rel="canonical" href="https://ninjapiraterobotalien.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ninjapiraterobotalien.com/">
   <meta property="og:title" content="Batata! Spud Royale for Android | Ninja Pirate Robot Alien">
-  <meta property="og:description" content="Spud Royale is a single-player blackjack battler in development for Android. Play against the Dealer and spend your Coins to knock out the other potato.">
-  <meta property="og:image" content="https://ninjapiraterobotalien.com/assets/images/home/batata-hero-v2.webp">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="Spud Royale fighters gather around a card table on Potato Island.">
+  <meta property="og:description" content="Play the hand. Outlast the potato. Watch Ace battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta property="og:image" content="https://ninjapiraterobotalien.com/assets/images/home/ace-and-king.webp">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="Ace and King Potato face off as an ace of spades slides across the table.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Batata! Spud Royale for Android | Ninja Pirate Robot Alien">
-  <meta name="twitter:description" content="Spud Royale is a single-player blackjack battler in development for Android. Play against the Dealer and spend your Coins to knock out the other potato.">
-  <meta name="twitter:image" content="https://ninjapiraterobotalien.com/assets/images/home/batata-hero-v2.webp">
-  <meta name="twitter:image:alt" content="Spud Royale fighters gather around a card table on Potato Island.">
+  <meta name="twitter:description" content="Play the hand. Outlast the potato. Watch Ace battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta name="twitter:image" content="https://ninjapiraterobotalien.com/assets/images/home/ace-and-king.webp">
+  <meta name="twitter:image:alt" content="Ace and King Potato face off as an ace of spades slides across the table.">
 
   <script src="/effects.js"></script>
-  <link rel="preload" as="image" href="/assets/images/home/batata-hero-v2.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/home/ace-and-king.webp" fetchpriority="high">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,14 +32,12 @@
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <div id="header-placeholder">
+  <div id="header-placeholder" data-static-header>
 <header class="site-header">
   <div class="container">
     <div class="header-content">
       <a href="/index.html" class="brand" aria-label="Batata! Spud Royale home">
-        <span class="brand-title">Batata! Spud Royale</span>
-        <span class="brand-sub">Ninja Pirate Robot Alien</span>
-      </a>
+        <span class="brand-title">Ninja Pirate Robot Alien</span></a>
       <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-navigation" hidden>
         <span></span>
         <span></span>
@@ -47,9 +45,9 @@
       </button>
       <nav id="primary-navigation" class="main-nav" aria-label="Primary">
         <ul>
-          <li><a href="/index.html" data-nav="home">Home</a></li>
-          <li><a href="/devlog/index.html" data-nav="devlog">Devlog</a></li>
-          <li><a href="/about/index.html" data-nav="about">About</a></li>
+          <li><a href="#gameplay-video">Gameplay</a></li>
+          <li><a href="#roster">Fighters</a></li>
+          <li><a href="#tournament">Tournament</a></li>
         </ul>
       </nav>
     </div>
@@ -58,35 +56,26 @@
 
 </div>
   <main id="main-content" tabindex="-1">
-    <header class="batata-hero">
-      <div class="hero-intro">
-        <h1 class="hero-logo-title"><img src="/assets/images/batata-spud-royale-logo.webp" alt="Batata! Spud Royale" width="1800" height="900"></h1>
-        <p class="hero-deck">Play the hand. Outlast the potato.</p>
-        <p>Play blackjack against the Dealer. Spend your Coins to knock out the other potato.</p>
-        <p class="platform-note">In development for Android.</p>
-        <div class="btn-group">
-          <a id="primary-game-action" class="btn btn-primary" href="#gameplay-video">Watch Gameplay</a>
-        </div>
-      </div>
-      <div class="hero-art">
-        <img src="/assets/images/home/batata-hero-v2.webp" alt="Ace, Pampa, and Ninja ready for a potato card battle" width="1280" height="720" fetchpriority="high">
+    <header class="island">
+      <img class="duel" src="/assets/images/home/ace-and-king.webp" width="1672" height="941" fetchpriority="high" alt="Ace grins at King Potato as the ace of spades slides across the table.">
+      <div class="pitch">
+        <h1><img src="/assets/images/batata-spud-royale-logo.webp" alt="Batata! Spud Royale"></h1>
+        <p>Blackjack where<br> losing costs health.</p>
+        <a class="launch-link" href="https://npragames.kit.com/b0c184c128">Get the launch email</a>
+        <a class="watch" href="#gameplay-video" data-watch><span aria-hidden="true">▶</span> Watch gameplay</a>
       </div>
     </header>
-    <section class="section section-alt" id="gameplay-video" aria-labelledby="gameplay-title">
-      <div class="container gameplay-layout">
-        <div>
-          <p class="kicker">Current gameplay</p>
-          <h2 id="gameplay-title">Watch Ace vs. Ninja</h2>
-          <p id="gameplay-explanation">Ace hits 21, earns 2 Coins, then spends both on Attack. Ninja has no Shield, so his HP drops from 22 to 19.</p>
-        </div>
-        <div class="deferred-video gameplay-player" data-video-player data-video="/assets/videos/home/spud-royale-gameplay.mp4" data-description="gameplay-explanation">
-          <div class="video-stage" style="aspect-ratio:720/1280"><img src="/assets/videos/home/spud-royale-gameplay-poster.webp" alt="Ace faces Ninja with a six of hearts, five of spades and ten of diamonds totaling 21." width="720" height="1280" loading="lazy"></div>
-          <button hidden class="btn btn-primary video-play" type="button" data-label="Ace vs. Ninja gameplay">Play gameplay clip</button>
-          <p role="status" aria-live="polite"></p>
-          <noscript><p>Enable JavaScript to play the video. The still and written example show what happens.</p></noscript>
-        </div>
-      </div>
+    <section id="gameplay-video" tabindex="-1" aria-labelledby="gameplay-title">
+      <h2 id="gameplay-title">A good hand can<br> start a fight.</h2>
+      <a data-watch class="match" href="/assets/videos/home/spud-royale-gameplay.mp4" aria-label="Play Ace vs. Ninja gameplay">
+        <i class="ace"></i><i class="ninja"></i><b aria-hidden="true">VS</b>
+        <strong>▶ &nbsp; Ace vs. Ninja</strong>
+      </a>
     </section>
+    <dialog id="film" aria-labelledby="film-title">
+      <div><strong id="film-title">Ace vs. Ninja</strong><button type="button" autofocus>Close ×</button></div>
+      <video controls muted playsinline preload="none" aria-label="Ace hits 21 and attacks Ninja"></video>
+    </dialog>
     <section class="section section-alt" id="how-to-play" aria-labelledby="loop-title">
       <div class="container">
         <h2 id="loop-title">How it plays</h2>
@@ -108,12 +97,12 @@
         </div></details>
       </div>
     </section>
-    <section class="section roster" id="roster"><div class="container"><p class="kicker">Pick your potato</p><h2>Different potatoes. Different chances.</h2><div class="grid-3"><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ace-roster-v2.webp" alt="Ace" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: Ace</p><h3>Ace</h3><p>Gain 1 Coin. Get an action ready sooner.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/pampa-roster-v2.webp" alt="Pampa" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 6</p><h3>Pampa</h3><p>Restore up to 1 HP. A little breathing room.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ninja_panel.webp" alt="Ninja" width="600" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 7</p><h3>Ninja</h3><p>Deal 1 damage, absorbed by Shield first. Keep the pressure on.</p></div></article></div><p class="media-note">Same rules. A different reason to hope for the next card.</p>
+    <section class="section roster" id="roster" tabindex="-1"><div class="container"><p class="kicker">Pick your potato</p><h2>Different potatoes. Different chances.</h2><div class="grid-3"><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ace-roster-v2.webp" alt="Ace" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: Ace</p><h3>Ace</h3><p>Gain 1 Coin. Get an action ready sooner.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/pampa-roster-v2.webp" alt="Pampa" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 6</p><h3>Pampa</h3><p>Restore up to 1 HP. A little breathing room.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ninja_panel.webp" alt="Ninja" width="600" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 7</p><h3>Ninja</h3><p>Deal 1 damage, absorbed by Shield first. Keep the pressure on.</p></div></article></div><p class="media-note">Same rules. A different reason to hope for the next card.</p>
       <aside class="progression-note">
         <h3>Coins and Gold</h3>
         <p><strong>Coins</strong> pay for actions within a bout. Earn <strong>Gold</strong> by finishing tournament bouts. Spend it between bouts in the Tournament Store. Supplies go straight into your Pouch, ready to use on the matching Battle Card.</p>
       </aside></div></section>
-    <section class="section section-dark" id="tournament" aria-labelledby="tournament-title"><div class="container tournament-layout"><div><p class="kicker">Beyond a single bout</p><h2 id="tournament-title">Eight potatoes. One champion.</h2><p>Win the bout. Face the next potato. One loss sends you to Second Chance; a second eliminates you unless you restore a tournament Heart.</p><p>HP is for the bout. Hearts are for the bracket.</p></div><div class="panel card tournament-stakes"><p class="kicker">Your tournament chances</p><ol><li><strong>Start with 2 hearts</strong><span>Eight contenders enter the tournament.</span></li><li><strong>First bout loss: 1 heart left</strong><span>You&#8217;re still in. Get ready for another matchup.</span></li><li><strong>Second bout loss: eliminated</strong><span>Start a new run or use an available Heart rescue.</span></li></ol></div></div></section>
+    <section class="section section-dark" id="tournament" tabindex="-1" aria-labelledby="tournament-title"><div class="container tournament-layout"><div><p class="kicker">Beyond a single bout</p><h2 id="tournament-title">Eight potatoes. One champion.</h2><p>Win the bout. Face the next potato. One loss sends you to Second Chance; a second eliminates you unless you restore a tournament Heart.</p><p>HP is for the bout. Hearts are for the bracket.</p></div><div class="panel card tournament-stakes"><p class="kicker">Your tournament chances</p><ol><li><strong>Start with 2 hearts</strong><span>Eight contenders enter the tournament.</span></li><li><strong>First bout loss: 1 heart left</strong><span>You&#8217;re still in. Get ready for another matchup.</span></li><li><strong>Second bout loss: eliminated</strong><span>Start a new run or use an available Heart rescue.</span></li></ol></div></div></section>
     <section class="section section-dark" id="luckys">
       <div class="container">
         <p class="kicker">A familiar hand. A potato twist.</p><h2>Meet your Lucky</h2>
@@ -131,8 +120,8 @@
     </section>
     <section class="section section-alt" id="development" aria-labelledby="development-title">
       <div class="container">
-        <h2 id="development-title">Follow development</h2>
-        <p>More gameplay and launch details will follow as the Android release takes shape.</p>
+        <h2 id="development-title">Follow Spud Royale</h2>
+        <p>Preparing for Android release.</p>
         <div class="btn-group">
           <a class="btn btn-secondary" href="https://www.threads.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Follow on Threads</a>
           <a href="https://www.instagram.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -142,6 +131,13 @@
       </div>
     </section>
   </main>
+  <div class="privacy-row">
+    <a href="/about/index.html#support">Contact support</a>
+    <details class="launch-privacy" id="launch-privacy">
+      <summary>Launch email privacy</summary>
+      <p>Sign up on Kit and confirm by email. We use your address only for the Spud Royale launch email. You can unsubscribe through Kit.</p>
+    </details>
+  </div>
   <div id="footer-placeholder">
 <footer class="site-footer">
   <div class="container">

@@ -8,6 +8,7 @@ FILES = ['index.html', 'script.js', 'effects.js', 'style.css', 'favicon.ico', 's
 FILES += ['assets/videos/home/spud-royale-gameplay.mp4', 'assets/videos/home/spud-royale-gameplay-poster.webp']
 FILES += ['links/index.html', 'links/links.css']
 FILES += [p.relative_to(ROOT).as_posix() for p in (ROOT / 'assets/images/links').iterdir() if p.suffix in {'.png', '.webp', '.svg'}]
+FILES += ['assets/images/home/ace-and-king.webp']
 DIRS = ['partials', 'studio', 'sackjack-island', 'devlogs', 'about', 'devlog']
 
 def stage():
