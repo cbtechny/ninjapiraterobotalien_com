@@ -6,25 +6,26 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Batata! Spud Royale for Android | Ninja Pirate Robot Alien</title>
-  <meta name="description" content="Play the hand. Outlast the potato. Watch Ace battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta name="description" content="Play the hand. Outlast the potato. Watch Disco Fry battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
   <link rel="canonical" href="https://ninjapiraterobotalien.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ninjapiraterobotalien.com/">
   <meta property="og:title" content="Batata! Spud Royale for Android | Ninja Pirate Robot Alien">
-  <meta property="og:description" content="Play the hand. Outlast the potato. Watch Ace battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta property="og:description" content="Play the hand. Outlast the potato. Watch Disco Fry battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
   <meta property="og:image" content="https://ninjapiraterobotalien.com/assets/images/home/ace-and-king.webp">
   <meta property="og:image:width" content="1672">
   <meta property="og:image:height" content="941">
   <meta property="og:image:alt" content="Ace and King Potato face off as an ace of spades slides across the table.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Batata! Spud Royale for Android | Ninja Pirate Robot Alien">
-  <meta name="twitter:description" content="Play the hand. Outlast the potato. Watch Ace battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta name="twitter:description" content="Play the hand. Outlast the potato. Watch Disco Fry battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
   <meta name="twitter:image" content="https://ninjapiraterobotalien.com/assets/images/home/ace-and-king.webp">
   <meta name="twitter:image:alt" content="Ace and King Potato face off as an ace of spades slides across the table.">
 
   <script src="/effects.js"></script>
   <link rel="preload" as="image" href="/assets/images/home/ace-and-king.webp" fetchpriority="high">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/island.css">
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,8 +46,8 @@
       </button>
       <nav id="primary-navigation" class="main-nav" aria-label="Primary">
         <ul>
+          <li><a href="#roster">Fighters</a></li>
           <li><a href="#gameplay-video">Gameplay</a></li>
-          <!-- Fighters link returns with the full roster. -->
           <li><a href="#tournament">Tournament</a></li>
         </ul>
       </nav>
@@ -60,70 +61,88 @@
       <img class="duel" src="/assets/images/home/ace-and-king.webp" width="1672" height="941" fetchpriority="high" alt="Ace grins at King Potato as the ace of spades slides across the table.">
       <div class="pitch">
         <h1><img src="/assets/images/batata-spud-royale-logo.webp" alt="Batata! Spud Royale"></h1>
-        <p>Blackjack where<br> losing costs health.</p>
+        <p class="platform">Single-player mobile card battler<br>Preparing for Android release</p>
+        <p class="crown">Eight potatoes.<br>One crown.</p>
+        <p class="promise">Play blackjack. Earn Coins.<br>Knock out your island rivals.</p>
         <a class="launch-link" href="https://npragames.kit.com/b0c184c128">Get the launch email</a>
-        <a class="watch" href="#gameplay-video" data-watch><span aria-hidden="true">▶</span> Watch gameplay</a>
+        <a class="watch" href="#gameplay-video" data-watch>&#9654; Watch gameplay</a>
       </div>
     </header>
-    <section id="gameplay-video" tabindex="-1" aria-labelledby="gameplay-title">
-      <h2 id="gameplay-title">A good hand can<br> start a fight.</h2>
-      <a data-watch class="match" href="/assets/videos/home/spud-royale-gameplay.mp4" aria-label="Play Ace vs. Ninja gameplay">
-        <i class="ace"></i><i class="ninja"></i><b aria-hidden="true">VS</b>
-        <strong>▶ &nbsp; Ace vs. Ninja</strong>
-      </a>
-    </section>
-    <dialog id="film" aria-labelledby="film-title">
-      <div><strong id="film-title">Ace vs. Ninja</strong><button type="button" autofocus>Close ×</button></div>
-      <video controls muted playsinline preload="none" aria-label="Ace hits 21 and attacks Ninja"></video>
-    </dialog>
-    <section class="section section-alt" id="how-to-play" aria-labelledby="loop-title">
-      <div class="container">
-        <h2 id="loop-title">How it plays</h2>
-        <div class="coin-hand">
-          <div>
-            <h3>Play the Dealer. Earn Coins.</h3>
-            <p>Hit or stand. Reach 21 to earn 2 Coins. Any other hand that doesn't bust earns 1, even if you lose. Bust and you earn none.</p>
-          </div>
-          <img src="/assets/images/home/ace-earns-two.webp" width="658" height="176" alt="Ace earns 2 Coins and now has 2 out of 4.">
+    <section id="roster" tabindex="-1" aria-labelledby="cast-title">
+      <div class="shore">
+        <h2 id="cast-title">Pick your potato</h2>
+        <p>Pick a fighter to see what happens when they draw their Lucky rank.</p>
+        <div class="lineup">
+          <a href="#bio-ace" class="fighter"><img src="/assets/images/island/ace.webp" alt="" loading="lazy"><span>Ace</span></a>
+          <a href="#bio-pampa" class="fighter"><img src="/assets/images/island/pampa.webp" alt="" loading="lazy"><span>Pampa</span></a>
+          <a href="#bio-tater_swiss" class="fighter"><img src="/assets/images/island/tater_swiss.webp" alt="" loading="lazy"><span>Tater Swiss</span></a>
+          <a href="#bio-yamanda" class="fighter"><img src="/assets/images/island/yamanda.webp" alt="" loading="lazy"><span>Yamanda</span></a>
+          <a href="#bio-yamantha" class="fighter"><img src="/assets/images/island/yamantha.webp" alt="" loading="lazy"><span>Yamantha</span></a>
+          <a href="#bio-ninja" class="fighter"><img src="/assets/images/island/ninja.webp" alt="" loading="lazy"><span>Ninja</span></a>
+          <a href="#bio-king_potato" class="fighter"><img src="/assets/images/island/king_potato.webp" alt="" loading="lazy"><span>King Potato</span></a>
+          <a href="#bio-disco_fry" class="fighter"><img src="/assets/images/island/disco_fry.webp" alt="" loading="lazy"><span>Disco Fry</span></a>
         </div>
-        <h3 class="battle-cost"><img src="/assets/images/home/bout-coin.webp" width="46" height="46" alt="">Spend 2 Coins or save them</h3>
-        <p>After your hand, play one available Battle Card or save your Coins for the next hand. Your rival gets a turn too. Outlast them to win the bout.</p>
-        <ul class="battle-moves">
-          <li><img src="/assets/images/home/bout-attack.webp" alt=""><strong>Attack</strong>Deal 3 damage. Shield takes the hit first.</li>
-          <li><img src="/assets/images/home/bout-defend.webp" alt=""><strong>Defend</strong>Gain up to 2 Shield.</li>
-          <li><img src="/assets/images/home/bout-heal.webp" alt=""><strong>Heal</strong>Restore up to 3 HP when hurt.</li>
-        </ul>
-        <p>Between bouts, spend earned Gold in the Tournament Store. A matching supply from your Pouch lets you play that card without spending Coins.</p>
-        <details class="rules-details"><summary>How the hand and resource rules work</summary><div class="rules-body">
+        <div class="spotlight">
+          <article id="bio-ace" class="bio"><b aria-hidden="true">A</b><div><h3>Ace</h3><p>Ace always calls the next hand.</p></div><p><strong>Lucky rank A</strong>Gain 1 Coin.</p></article>
+          <article id="bio-pampa" class="bio"><b aria-hidden="true">6</b><div><h3>Pampa</h3><p>Pampa trusts his instincts and his mustache in equal measure.</p></div><p><strong>Lucky rank 6</strong>Recover 1 HP if hurt.</p></article>
+          <article id="bio-tater_swiss" class="bio"><b aria-hidden="true">10</b><div><h3>Tater Swiss</h3><p>Tater Swiss brings the heat and can take it, too.</p></div><p><strong>Lucky rank 10</strong>Gain 1 Coin.</p></article>
+          <article id="bio-yamanda" class="bio"><b aria-hidden="true">5</b><div><h3>Yamanda</h3><p>Yamanda feels right at home in the shadows.</p></div><p><strong>Lucky rank 5</strong>Deal 1 damage and recover 1 HP if hurt. Shield can block the hit.</p></article>
+          <article id="bio-yamantha" class="bio"><b aria-hidden="true">Q</b><div><h3>Yamantha</h3><p>Yamantha keeps an eye on the path ahead.</p></div><p><strong>Lucky rank Q</strong>Your rival loses 1 Coin if they have one.</p></article>
+          <article id="bio-ninja" class="bio"><b aria-hidden="true">7</b><div><h3>Ninja</h3><p>Quiet behind the mask, Ninja makes a point of arriving unseen.</p></div><p><strong>Lucky rank 7</strong>Deal 1 damage. Shield takes the hit first.</p></article>
+          <article id="bio-king_potato" class="bio"><b aria-hidden="true">K</b><div><h3>King Potato</h3><p>King Potato expects a bow before the first card is dealt.</p></div><p><strong>Lucky rank K</strong>Gain 1 Shield, up to 4.</p></article>
+          <article id="bio-disco_fry" class="bio"><b aria-hidden="true">8</b><div><h3>Disco Fry</h3><p>Disco Fry brings his own beat to the table.</p></div><p><strong>Lucky rank 8</strong>Gain 1 Shield if your rival has more Shield than you.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="gameplay-video" tabindex="-1" aria-labelledby="gameplay-title">
+      <div class="tabletop">
+        <header class="deal">
+          <div class="cameo"><img src="/assets/images/island/dealer.webp" alt="The Dealer winks" loading="lazy"><p>Twenty-one. Two Coins.<br>Your move.</p></div>
+          <h2 id="gameplay-title">A good hand<br>starts a fight.</h2>
+          <a class="match" href="/assets/videos/home/disco-ninja-21-attack-sfx.mp4" data-watch>&#9654; Watch Disco Fry vs. Ninja</a>
+        </header>
+        <div class="sequence">
+          <figure><div><img src="/assets/images/island/result.webp" alt="Disco Fry wins 21 to 17 and earns 2 Coins" loading="lazy"></div><figcaption>Hit 21 <em>+2 Coins</em></figcaption></figure>
+          <figure><div><img src="/assets/images/island/attack.webp" alt="Attack costs 2 Coins and deals 3 damage" loading="lazy"></div><figcaption>Play Attack <em>2 Coins</em></figcaption></figure>
+          <figure><div><img src="/assets/images/island/before.webp" alt="Ninja starts at 22 HP without Shield" loading="lazy"><img src="/assets/images/island/after.webp" alt="Ninja has 19 HP left" loading="lazy"></div><figcaption>Ninja takes the hit <em>22 &rarr; 19 HP</em></figcaption></figure>
+        </div>
+        <details class="transcript"><summary>Clip transcript</summary>
+          <p>Disco Fry draws a ten and an ace. His 21 beats the Dealer's 17. He spends both Coins on Attack. Ninja has no Shield, so his health drops from 22 HP to 19. Ninja draws his Lucky 7 and hits Disco Fry for 1 damage.</p>
+        </details>
+        <div id="how-to-play">
+          <h3>Hit or stand?</h3>
+          <p>Get close to 21. A loss costs health. Go over and it hurts even more. Save your Coins or spend them after the hand.</p>
+          <ul class="battle-moves">
+            <li><img src="/assets/images/home/bout-attack.webp" alt=""><strong>Attack</strong>Deal 3 damage.</li>
+            <li><img src="/assets/images/home/bout-defend.webp" alt=""><strong>Defend</strong>Gain up to 2 Shield.</li>
+            <li><img src="/assets/images/home/bout-heal.webp" alt=""><strong>Heal</strong>Recover up to 3 HP.</li>
+          </ul>
+          <details class="rules-details"><summary>How the hand and resource rules work</summary><div class="rules-body">
           <p><strong>Coins:</strong> reaching 21 earns 2. Every other non-bust outcome earns 1, including a loss or a tie. A bust earns none. Lucky bonuses are extra.</p>
           <p><strong>Damage:</strong> an ordinary loss against the dealer deals 3 damage; a bust deals 4. Shield absorbs damage before HP. Other hand results do not deal this loss damage.</p>
           <p><strong>Actions:</strong> A standard Battle Card costs 2 Coins. After your hand resolves, use one available action or skip it. A matching consumable in your Pouch can cover the action for zero Coins. Attack deals 3 damage, Defend adds up to 2 Shield, and Heal restores up to 3 HP.</p>
           <p><strong>Limits:</strong> HP cannot exceed its maximum; Shield cannot exceed 4. Heal is available when you&#8217;re below full health; Defend when Shield is below its limit.</p>
           <p><strong>A fresh bout:</strong> HP resets to full, Coins and Shield to zero. Between hands in the same bout, your remaining resources carry over.</p>
         </div></details>
+        </div>
       </div>
     </section>
-    <section class="section roster" id="roster" tabindex="-1" hidden><div class="container"><p class="kicker">Pick your potato</p><h2>Different potatoes. Different chances.</h2><div class="grid-3"><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ace-roster-v2.webp" alt="Ace" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: Ace</p><h3>Ace</h3><p>Gain 1 Coin. Get an action ready sooner.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/pampa-roster-v2.webp" alt="Pampa" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 6</p><h3>Pampa</h3><p>Restore up to 1 HP. A little breathing room.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ninja_panel.webp" alt="Ninja" width="600" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 7</p><h3>Ninja</h3><p>Deal 1 damage, absorbed by Shield first. Keep the pressure on.</p></div></article></div><p class="media-note">Same rules. A different reason to hope for the next card.</p>
-      <aside class="progression-note">
-        <h3>Coins and Gold</h3>
-        <p><strong>Coins</strong> pay for actions within a bout. Earn <strong>Gold</strong> by finishing tournament bouts. Spend it between bouts in the Tournament Store. Supplies go straight into your Pouch, ready to use on the matching Battle Card.</p>
-      </aside></div></section>
-    <section class="section section-dark" id="tournament" tabindex="-1" aria-labelledby="tournament-title"><div class="container tournament-layout"><div><p class="kicker">Beyond a single bout</p><h2 id="tournament-title">Eight potatoes. One champion.</h2><p>Win the bout. Face the next potato. One loss sends you to Second Chance; a second eliminates you unless you restore a tournament Heart.</p><p>HP is for the bout. Hearts are for the bracket.</p></div><div class="panel card tournament-stakes"><p class="kicker">Your tournament chances</p><ol><li><strong>Start with 2 hearts</strong><span>Eight contenders enter the tournament.</span></li><li><strong>First bout loss: 1 heart left</strong><span>You&#8217;re still in. Get ready for another matchup.</span></li><li><strong>Second bout loss: eliminated</strong><span>Start a new run or use an available Heart rescue.</span></li></ol></div></div></section>
-    <section class="section section-dark" id="luckys">
-      <div class="container">
-        <p class="kicker">A familiar hand. A potato twist.</p><h2>Meet your Lucky</h2>
-        <p class="section-lead">Your character has a Lucky rank. When that rank lands in their hand, their Lucky triggers automatically.</p>
-        <p>Luckys can trigger on opening cards and later draws of any suit. Your rival has a Lucky too.</p>
-        <div class="grid-2 lucky-demos">
-          <article class="lucky-example">
-              <img src="/assets/images/home/ace-roster-v2.webp" alt="" loading="lazy">
-              <div><p class="kicker">Ace</p><h3>Draw an Ace</h3><p id="ace-explanation">Gain 1 extra Coin.</p></div>
-          </article>
-          <article class="lucky-example">
-              <img src="/assets/images/home/pampa-roster-v2.webp" alt="" loading="lazy">
-              <div><p class="kicker">Pampa</p><h3>Draw a 6</h3><p id="pampa-explanation">Restore up to 1 HP when hurt.</p></div>
-          </article>
+    <dialog id="film" aria-labelledby="film-title">
+      <div><strong id="film-title">Disco Fry vs. Ninja</strong><button type="button" autofocus>Close ×</button></div>
+      <video controls poster="/assets/videos/home/disco-ninja.webp" playsinline preload="none" aria-label="Disco Fry hits 21 and attacks Ninja"></video>
+    </dialog>
+    <section id="tournament" tabindex="-1" aria-labelledby="cup-title">
+      <div class="tour">
+        <a class="screen bracket" href="/assets/images/island/cup.webp" aria-label="Enlarge the real tournament bracket"><img src="/assets/images/island/cup.webp" alt="Ace faces Yamanda. Four fighters hold two Hearts and four are in Second Chance." loading="lazy"></a>
+        <div class="tour-copy">
+          <p class="eyeline">Island Tournament</p>
+          <h2 id="cup-title">Two Hearts. <br>One crown.</h2>
+          <p>Lose a bout and drop into <strong>Second Chance</strong> with one Heart. Lose again and you're out unless you restore a Heart.</p>
+          <h3>Stock your Pouch</h3>
+          <p>Coins pay for moves during a bout. Spend earned <strong>Gold</strong> between bouts in the Tournament Store. A Free Heal lets you recover up to 3 HP without spending Coins.</p>
         </div>
+        <a class="screen shop" href="/assets/images/island/store.webp" aria-label="Enlarge the real Power-Ups store"><img src="/assets/images/island/store.webp" alt="Power-Ups for Gold, including Free Heal, Free Shield and Tournament Heart" loading="lazy"></a>
+        <aside class="prizes"><img src="/assets/images/island/champion.webp" alt="Ace wearing the Champion Cap" loading="lazy"><p><strong>Bring home the crown.</strong> Win the tournament with Ace to unlock his Champion Cap. Deal HP damage with Attack to earn the Clean Hit badge.</p></aside>
       </div>
     </section>
     <section class="section section-alt" id="development" aria-labelledby="development-title">
@@ -131,8 +150,8 @@
         <h2 id="development-title">Follow Spud Royale</h2>
         <p>Preparing for Android release.</p>
         <div class="btn-group">
-          <a class="btn btn-secondary" href="https://www.threads.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Follow on Threads</a>
-          <a href="https://www.instagram.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a class="btn btn-secondary" href="https://www.instagram.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
+          <a href="https://www.threads.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Threads</a>
           <a href="https://www.facebook.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Facebook</a>
         </div>
         <p>Read the <a href="/devlog/index.html">Devlog</a> or explore the <a href="https://ninjapiraterobotalien.itch.io/batata" target="_blank" rel="noopener noreferrer">historical Batata build on itch.io</a>.</p>

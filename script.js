@@ -1,6 +1,7 @@
 /** Shared components enhance complete static navigation; failed requests leave it intact. */
 document.addEventListener('DOMContentLoaded', () => {
   initMatch();
+  initFighters();
   highlightActiveNav();
   initMobileMenu();
   injectComponents();
@@ -110,4 +111,61 @@ function initMatch() {
     video.load();
     opener?.focus({ preventScroll: true });
   });
+}
+
+// Static fragment links and all bios work before enhancement.
+function initFighters() {
+  const bar = document.querySelector('.lineup');
+  if (!bar) return;
+  const links = [...bar.querySelectorAll('.fighter')];
+  const desktop = matchMedia('(min-width: 801px)');
+  const desktopOrder = ['pampa', 'yamantha', 'disco_fry', 'ace', 'king_potato', 'yamanda', 'tater_swiss', 'ninja'];
+  function arrange() {
+    const focused = document.activeElement;
+    if (desktop.matches) {
+      desktopOrder.forEach(id => bar.append(bar.querySelector('[href="#bio-' + id + '"]')));
+    } else {
+      links.forEach(link => bar.append(link));
+    }
+    if (links.includes(focused)) focused.focus({ preventScroll:true });
+  }
+  desktop.addEventListener('change', arrange);
+  if (desktop.matches) arrange();
+  const bios = links.map(link => document.getElementById(link.hash.slice(1)));
+  if (bios.some(bio => !bio)) return;
+  bar.setAttribute('role', 'tablist');
+  bar.setAttribute('aria-label', 'Island fighters');
+  function select(index) {
+    links.forEach((link, i) => {
+      link.tabIndex = i === index ? 0 : -1;
+      link.setAttribute('aria-selected', String(i === index));
+      bios[i].hidden = i !== index;
+    });
+  }
+  links.forEach((link, i) => {
+    link.id = 'tab-' + bios[i].id;
+    link.setAttribute('role', 'tab');
+    link.setAttribute('aria-controls', bios[i].id);
+    bios[i].setAttribute('role', 'tabpanel');
+    bios[i].setAttribute('aria-labelledby', link.id);
+    bios[i].tabIndex = 0;
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      select(i);
+    });
+    link.addEventListener('keydown', event => {
+      const count = links.length;
+      const step = desktop.matches ? 1 : 4;
+      const position = [...bar.children].indexOf(link);
+      const next = { ArrowLeft:position-1, ArrowRight:position+1, ArrowUp:position-step, ArrowDown:position+step,
+        Home:0, End:count-1, ' ':position }[event.key];
+      if (typeof next !== 'number') return;
+      event.preventDefault();
+      const target = links.indexOf(bar.children[(next + count) % count]);
+      select(target);
+      links[target].focus();
+    });
+  });
+  select(Math.max(0, links.findIndex(link => link.hash === location.hash)));
 }
