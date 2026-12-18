@@ -22,3 +22,13 @@ section{margin-bottom:26px}.featured{margin-bottom:30px}.eyebrow{display:block;t
 .bio-launch { width: 100%; justify-content: space-between; text-transform: none; }
 .bio-feature p { margin: .65rem 0 0; color: var(--text-secondary); font-size: .9rem; }
 .links-page h2.eyebrow { text-transform: uppercase; letter-spacing: .14em; }
+
+/* The links hub disallows scripts. Use native disclosure on phones. */
+.links-page .skip { z-index:1000 }
+.links-menu { display:none }
+@media (max-width:768px) {
+  .links-menu { display:block }
+  .links-menu summary { list-style:none; cursor:pointer }
+  .links-menu summary::-webkit-details-marker { display:none }
+  .links-page #primary-navigation { display:none }
+}
