@@ -46,7 +46,7 @@
       <nav id="primary-navigation" class="main-nav" aria-label="Primary">
         <ul>
           <li><a href="#gameplay-video">Gameplay</a></li>
-          <li><a href="#roster">Fighters</a></li>
+          <!-- Fighters link returns with the full roster. -->
           <li><a href="#tournament">Tournament</a></li>
         </ul>
       </nav>
@@ -79,15 +79,21 @@
     <section class="section section-alt" id="how-to-play" aria-labelledby="loop-title">
       <div class="container">
         <h2 id="loop-title">How it plays</h2>
-        <p class="section-lead">Hit 21 to earn 2 Coins. Spend them on Attack to deal 3 damage. If your rival has no Shield, that comes straight off their HP.</p>
-        <p>A bout lasts across several hands. Your health and resources carry over until someone runs out of HP.</p>
-        <ol class="bout-loop">
-          <li><span class="step-number" aria-hidden="true">01</span><h3>Play your hand</h3><p>Hit or Stand. Get close to 21 without busting. Your Lucky might give you a boost.</p></li>
-          <li><span class="step-number" aria-hidden="true">02</span><h3>Face the result</h3><p>Face the Dealer. A loss hurts, and a bust hurts more. Finish without busting to earn Coins.</p></li>
-          <li><span class="step-number" aria-hidden="true">03</span><h3>Spend or save</h3><p>Attack, Defend, or Heal after your hand&#8212;or save your Coins for later.</p></li>
-          <li><span class="step-number" aria-hidden="true">04</span><h3>Weather their turn</h3><p>Your rival gets a turn too. Outlast them to win the bout.</p></li>
-        </ol>
-        <details class="decision-details"><summary>Two Coins. Attack, Defend, or Heal?</summary><div class="rules-body"><p>You have 1 Coin. Finish a hand without busting and you earn at least 1 more. Now you can spend 2&#8212;or hold on to them.</p><ul class="action-options"><li><strong>Attack</strong><span>Deal 3 damage. Shield takes the hit first.</span></li><li><strong>Defend</strong><span>Gain up to 2 Shield for incoming damage.</span></li><li><strong>Heal</strong><span>Restore up to 3 HP when you&#8217;re hurt.</span></li></ul><p>No Coins spent? They stay with you for the next hand in this bout.</p></div></details>
+        <div class="coin-hand">
+          <div>
+            <h3>Play the Dealer. Earn Coins.</h3>
+            <p>Hit or stand. Reach 21 to earn 2 Coins. Any other hand that doesn't bust earns 1, even if you lose. Bust and you earn none.</p>
+          </div>
+          <img src="/assets/images/home/ace-earns-two.webp" width="658" height="176" alt="Ace earns 2 Coins and now has 2 out of 4.">
+        </div>
+        <h3 class="battle-cost"><img src="/assets/images/home/bout-coin.webp" width="46" height="46" alt="">Spend 2 Coins or save them</h3>
+        <p>After your hand, play one available Battle Card or save your Coins for the next hand. Your rival gets a turn too. Outlast them to win the bout.</p>
+        <ul class="battle-moves">
+          <li><img src="/assets/images/home/bout-attack.webp" alt=""><strong>Attack</strong>Deal 3 damage. Shield takes the hit first.</li>
+          <li><img src="/assets/images/home/bout-defend.webp" alt=""><strong>Defend</strong>Gain up to 2 Shield.</li>
+          <li><img src="/assets/images/home/bout-heal.webp" alt=""><strong>Heal</strong>Restore up to 3 HP when hurt.</li>
+        </ul>
+        <p>Between bouts, spend earned Gold in the Tournament Store. A matching supply from your Pouch lets you play that card without spending Coins.</p>
         <details class="rules-details"><summary>How the hand and resource rules work</summary><div class="rules-body">
           <p><strong>Coins:</strong> reaching 21 earns 2. Every other non-bust outcome earns 1, including a loss or a tie. A bust earns none. Lucky bonuses are extra.</p>
           <p><strong>Damage:</strong> an ordinary loss against the dealer deals 3 damage; a bust deals 4. Shield absorbs damage before HP. Other hand results do not deal this loss damage.</p>
@@ -97,7 +103,7 @@
         </div></details>
       </div>
     </section>
-    <section class="section roster" id="roster" tabindex="-1"><div class="container"><p class="kicker">Pick your potato</p><h2>Different potatoes. Different chances.</h2><div class="grid-3"><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ace-roster-v2.webp" alt="Ace" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: Ace</p><h3>Ace</h3><p>Gain 1 Coin. Get an action ready sooner.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/pampa-roster-v2.webp" alt="Pampa" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 6</p><h3>Pampa</h3><p>Restore up to 1 HP. A little breathing room.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ninja_panel.webp" alt="Ninja" width="600" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 7</p><h3>Ninja</h3><p>Deal 1 damage, absorbed by Shield first. Keep the pressure on.</p></div></article></div><p class="media-note">Same rules. A different reason to hope for the next card.</p>
+    <section class="section roster" id="roster" tabindex="-1" hidden><div class="container"><p class="kicker">Pick your potato</p><h2>Different potatoes. Different chances.</h2><div class="grid-3"><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ace-roster-v2.webp" alt="Ace" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: Ace</p><h3>Ace</h3><p>Gain 1 Coin. Get an action ready sooner.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/pampa-roster-v2.webp" alt="Pampa" width="800" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 6</p><h3>Pampa</h3><p>Restore up to 1 HP. A little breathing room.</p></div></article><article class="panel card roster-card frame-corners"><div class="media-frame"><img src="/assets/images/home/ninja_panel.webp" alt="Ninja" width="600" height="800" loading="lazy"></div><div class="roster-card-body"><p class="stat-chip">Lucky rank: 7</p><h3>Ninja</h3><p>Deal 1 damage, absorbed by Shield first. Keep the pressure on.</p></div></article></div><p class="media-note">Same rules. A different reason to hope for the next card.</p>
       <aside class="progression-note">
         <h3>Coins and Gold</h3>
         <p><strong>Coins</strong> pay for actions within a bout. Earn <strong>Gold</strong> by finishing tournament bouts. Spend it between bouts in the Tournament Store. Supplies go straight into your Pouch, ready to use on the matching Battle Card.</p>
@@ -109,11 +115,13 @@
         <p class="section-lead">Your character has a Lucky rank. When that rank lands in their hand, their Lucky triggers automatically.</p>
         <p>Luckys can trigger on opening cards and later draws of any suit. Your rival has a Lucky too.</p>
         <div class="grid-2 lucky-demos">
-          <article class="panel card demo-card"><p class="kicker">01 / Ace</p><h3>Draw an Ace &#8594; +1 Coin</h3>
-            <p id="ace-explanation">Ace gets an extra Coin whenever an Ace lands in his hand. That can help pay for an action later.</p>
+          <article class="lucky-example">
+              <img src="/assets/images/home/ace-roster-v2.webp" alt="" loading="lazy">
+              <div><p class="kicker">Ace</p><h3>Draw an Ace</h3><p id="ace-explanation">Gain 1 extra Coin.</p></div>
           </article>
-          <article class="panel card demo-card"><p class="kicker">02 / Pampa</p><h3>Draw a 6 &#8594; restore 1 HP</h3>
-            <p id="pampa-explanation">Pampa&#8217;s 6 restores 1 HP when he needs it. At full health, it restores nothing.</p>
+          <article class="lucky-example">
+              <img src="/assets/images/home/pampa-roster-v2.webp" alt="" loading="lazy">
+              <div><p class="kicker">Pampa</p><h3>Draw a 6</h3><p id="pampa-explanation">Restore up to 1 HP when hurt.</p></div>
           </article>
         </div>
       </div>

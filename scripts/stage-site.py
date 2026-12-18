@@ -9,6 +9,9 @@ FILES += ['assets/videos/home/spud-royale-gameplay.mp4', 'assets/videos/home/spu
 FILES += ['links/index.html', 'links/links.css']
 FILES += [p.relative_to(ROOT).as_posix() for p in (ROOT / 'assets/images/links').iterdir() if p.suffix in {'.png', '.webp', '.svg'}]
 FILES += ['assets/images/home/ace-and-king.webp']
+FILES += ['assets/images/home/ace-earns-two.webp', 'assets/images/home/bout-coin.webp',
+          'assets/images/home/bout-attack.webp', 'assets/images/home/bout-defend.webp',
+          'assets/images/home/bout-heal.webp']
 DIRS = ['partials', 'studio', 'sackjack-island', 'devlogs', 'about', 'devlog']
 
 def stage():
