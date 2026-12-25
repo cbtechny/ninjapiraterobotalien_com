@@ -1,11 +1,39 @@
-# Batata website
+# Ninja Pirate Robot Alien: Spud Royale website
 
-Static HTML/CSS/vanilla JavaScript for Batata! Spud Royale, a single-player blackjack battler in development. Google Play and Amazon Fire tablets are planned; timing/device support remain unconfirmed. Earlier itch.io builds are historical, not the forthcoming mobile release.
+A static studio and game website, built in HTML, CSS and vanilla JavaScript. It introduces **Spud Royale**, a single-player card battler preparing for Android: play hands against the dealer, earn Coins, and use them in battles against potato rivals.
 
-Production: https://ninjapiraterobotalien.com/. HTTP and the GitHub Pages project URL were verified redirecting here on October 18, 2026; root-relative paths are intentional. The live revision is main at 165fa44, distinct from this currdev repair.
+- **Live site:** [ninjapiraterobotalien.com](https://ninjapiraterobotalien.com/)
+- **Launch updates:** [Spud Royale email signup](https://npragames.kit.com/b0c184c128)
+- **Technical focus:** accessibility fallbacks, asset/link checks, a narrow publication manifest and a GitHub Pages workflow.
 
-The existing currdev design, art, gameplay wording and two click-to-load video demos are preserved. Threads is the direct hero action. No JS is required for navigation, explanations, previews or static updates. Shared partials enhance complete fallbacks; HTTP/network failures leave navigation usable.
+## How the website is built
 
-`python scripts/stage-site.py` creates `_site`; `python scripts/check-site.py _site` checks publication completeness, including CSS/JS asset references. Move an existing output aside before restaging. Serve with `python -m http.server 8897 --directory _site`. Set `SITE_URL=http://127.0.0.1:8897` before running either browser script. Playwright/Microsoft Edge checks live in `scripts/verify-batata-site.cjs` and `scripts/verify-repair.cjs`. JS syntax and `git diff --check` are also required.
+- `index.html`, `style.css`, `script.js`: content, responsive presentation and progressive enhancement.
+- `partials/`: shared navigation/footer fragments with static page fallbacks.
+- [scripts/stage-site.py](scripts/stage-site.py): copy the intended public files into `_site`; keep development-only assets and notes outside the deployment artifact.
+- [scripts/check-site.py](scripts/check-site.py): check staged references, fragments, encoding and publication exclusions.
+- [GitHub Pages workflow](.github/workflows/deploy.yml): stage and validate before publishing from `main`.
 
-Pages deploys only on main pushes/manual workflow, with write permissions limited to deploy. This PR targets currdev and does not deploy. See [handoff](BATATA_SITE_HANDOFF.md) and [repair evidence](docs/currdev-repair-verification.md). Intentional public contact: info@ninjapiraterobotalien.com. No Kit, analytics or email collection is integrated.
+## Run locally
+
+From the repository root, with Python 3 installed:
+
+```sh
+python3 scripts/stage-site.py
+python3 scripts/check-site.py _site
+python3 -m http.server 8897 --directory _site
+```
+
+Open [127.0.0.1:8897](http://127.0.0.1:8897). On Windows use `python` in place of `python3` if that is the installed command. Move an existing `_site` output aside before staging again. Root-relative routes are intentional.
+
+## Verification and deployment
+
+GitHub Pages deploys on a push to `main` or a manual workflow dispatch. The production workflow publishes only the staged output, not the entire working tree.
+
+Existing browser verification scripts (`scripts/verify-batata-site.cjs` and `scripts/verify-repair.cjs`) document earlier checks; some selectors need updating for the current homepage. Do not treat historical check results as a current browser pass. Set `SITE_URL` to the local preview URL when running a compatible browser check.
+
+Public studio contact: info@ninjapiraterobotalien.com. The current signup link points to Kit; the website itself does not collect email addresses. Earlier itch builds are historical, not the upcoming Android release.
+
+This repository contains studio-branded artwork and game marketing assets. Public visibility does not grant a general redistribution license.
+
+See also: [handoff](BATATA_SITE_HANDOFF.md), [historical repair evidence](docs/currdev-repair-verification.md).
