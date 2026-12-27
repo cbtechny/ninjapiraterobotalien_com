@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Batata! Spud Royale for Android | Ninja Pirate Robot Alien</title>
-  <meta name="description" content="Play the hand. Outlast the potato. Watch Disco Fry battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <title>Batata! Spud Royale – Play the Free Web Demo | Ninja Pirate Robot Alien</title>
+  <meta name="description" content="Blackjack where losing hands cost HP. Play one free browser bout as Ace against King Potato. The full Spud Royale game is preparing for Android.">
   <link rel="canonical" href="https://ninjapiraterobotalien.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ninjapiraterobotalien.com/">
-  <meta property="og:title" content="Batata! Spud Royale for Android | Ninja Pirate Robot Alien">
-  <meta property="og:description" content="Play the hand. Outlast the potato. Watch Disco Fry battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta property="og:title" content="Batata! Spud Royale – Play the Free Web Demo | Ninja Pirate Robot Alien">
+  <meta property="og:description" content="Blackjack where losing hands cost HP. Play one free browser bout as Ace against King Potato. The full Spud Royale game is preparing for Android.">
   <meta property="og:image" content="https://ninjapiraterobotalien.com/assets/images/home/ace-and-king.webp">
   <meta property="og:image:width" content="1672">
   <meta property="og:image:height" content="941">
   <meta property="og:image:alt" content="Ace and King Potato face off as an ace of spades slides across the table.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Batata! Spud Royale for Android | Ninja Pirate Robot Alien">
-  <meta name="twitter:description" content="Play the hand. Outlast the potato. Watch Disco Fry battle Ninja in Spud Royale, a single-player blackjack battler preparing for Android release.">
+  <meta name="twitter:title" content="Batata! Spud Royale – Play the Free Web Demo | Ninja Pirate Robot Alien">
+  <meta name="twitter:description" content="Blackjack where losing hands cost HP. Play one free browser bout as Ace against King Potato. The full Spud Royale game is preparing for Android.">
   <meta name="twitter:image" content="https://ninjapiraterobotalien.com/assets/images/home/ace-and-king.webp">
   <meta name="twitter:image:alt" content="Ace and King Potato face off as an ace of spades slides across the table.">
 
   <script src="/effects.js"></script>
   <link rel="preload" as="image" href="/assets/images/home/ace-and-king.webp" fetchpriority="high">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/island.css">
+  <link rel="stylesheet" href="/island.css?v=demo-yt-20261227">
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,6 +46,7 @@
       </button>
       <nav id="primary-navigation" class="main-nav" aria-label="Primary">
         <ul>
+          <li><a class="nav-demo" href="#demo">Free demo</a></li>
           <li><a href="#roster">Fighters</a></li>
           <li><a href="#gameplay-video">Gameplay</a></li>
           <li><a href="#tournament">Tournament</a></li>
@@ -61,13 +62,41 @@
       <img class="duel" src="/assets/images/home/ace-and-king.webp" width="1672" height="941" fetchpriority="high" alt="Ace grins at King Potato as the ace of spades slides across the table.">
       <div class="pitch">
         <h1><img src="/assets/images/batata-spud-royale-logo.webp" alt="Batata! Spud Royale"></h1>
-        <p class="platform">Single-player mobile card battler<br>Preparing for Android release</p>
+        <p class="platform">Free browser demo &bull; Preparing for Android</p>
         <p class="crown">Eight potatoes.<br>One crown.</p>
-        <p class="promise">Play blackjack. Earn Coins.<br>Knock out your island rivals.</p>
-        <a class="launch-link" href="https://npragames.kit.com/b0c184c128">Get the launch email</a>
-        <a class="watch" href="#gameplay-video" data-watch>&#9654; Watch gameplay</a>
+        <p class="promise">Blackjack where losing<br>hands cost HP.</p>
+        <a class="launch-link demo-play" id="primary-demo-action" href="https://ninjapiraterobotalien.itch.io/batata-web-demo">Play the free demo <span aria-hidden="true">&rarr;</span></a>
+        <div class="hero-secondary">
+          <a href="#demo-trailer">&#9654; Watch trailer</a>
+          <a href="https://npragames.kit.com/b0c184c128">Get Android launch news</a>
+        </div>
       </div>
     </header>
+    <section class="demo-feature" id="demo" tabindex="-1" aria-labelledby="demo-title">
+      <div class="demo-feature-inner">
+        <div class="demo-feature-copy">
+          <p class="demo-kicker"><span aria-hidden="true">&#9824;</span> Playable web demo</p>
+          <h2 id="demo-title">The King is<br> waiting.</h2>
+          <p class="demo-description">You are Ace. He is King Potato. Play the Dealer, earn Coins, and use Battle Cards to attack, defend or heal.</p>
+          <p class="demo-facts">One bout. Right in your browser. Free to play.</p>
+          <a class="demo-feature-play" href="https://ninjapiraterobotalien.itch.io/batata-web-demo">Challenge King Potato <span aria-hidden="true">&rarr;</span></a>
+          <a class="demo-feature-launch" href="https://npragames.kit.com/b0c184c128">Want the full game? Get the Android launch email.</a>
+        </div>
+        <figure class="demo-trailer" id="demo-trailer">
+          <div class="demo-video-frame">
+            <a class="demo-video-launch" href="https://youtu.be/gZGsa-2pP0w?is=KevXjxlqe34MEMEb" data-youtube-trailer aria-label="Play the Spud Royale trailer on YouTube">
+              <img src="/assets/videos/home/spud-royale-demo-trailer.webp" alt="Spud Royale trailer: Ace faces King Potato" width="1280" height="720" loading="lazy">
+              <span class="demo-video-play" aria-hidden="true">&#9654;</span>
+              <span class="demo-video-label">Watch trailer</span>
+            </a>
+          </div>
+          <figcaption id="demo-video-caption"><span>Official demo trailer</span><span>27 sec &bull; Real gameplay &bull; <a href="https://youtu.be/gZGsa-2pP0w?is=KevXjxlqe34MEMEb">Watch on YouTube</a></span></figcaption>
+          <details class="demo-transcript"><summary>Trailer description</summary>
+            <p>Ace faces King Potato. He draws cards against the Dealer, loses a hand and 3 HP, and earns Coins. He chooses an Attack Battle Card and hits King. The eight full-game fighters appear, followed by the free one-bout demo invitation and Android release list.</p>
+          </details>
+        </figure>
+      </div>
+    </section>
     <section id="roster" tabindex="-1" aria-labelledby="cast-title">
       <div class="shore">
         <h2 id="cast-title">Pick your potato</h2>
@@ -154,7 +183,7 @@
           <a href="https://www.threads.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Threads</a>
           <a href="https://www.facebook.com/ninjapiraterobotalien/" target="_blank" rel="noopener noreferrer">Facebook</a>
         </div>
-        <p>Read the <a href="/devlog/index.html">Devlog</a> or explore the <a href="https://ninjapiraterobotalien.itch.io/batata" target="_blank" rel="noopener noreferrer">historical Batata build on itch.io</a>.</p>
+        <p><a href="https://ninjapiraterobotalien.itch.io/batata-web-demo">Play the new free web demo</a>, read the <a href="/devlog/index.html">Devlog</a>, or explore the <a href="https://ninjapiraterobotalien.itch.io/batata" target="_blank" rel="noopener noreferrer">historical Batata build on itch.io</a>.</p>
       </div>
     </section>
   </main>
@@ -180,5 +209,5 @@
 </footer>
 
 </div>
-  <script src="/script.js"></script>
+  <script src="/script.js?v=demo-yt-20261227"></script>
 </body></html>

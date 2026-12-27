@@ -1,6 +1,7 @@
 /** Shared components enhance complete static navigation; failed requests leave it intact. */
 document.addEventListener('DOMContentLoaded', () => {
   initMatch();
+  initDemoTrailer();
   initFighters();
   highlightActiveNav();
   initMobileMenu();
@@ -168,4 +169,25 @@ function initFighters() {
     });
   });
   select(Math.max(0, links.findIndex(link => link.hash === location.hash)));
+}
+
+// Do not contact YouTube until a visitor chooses to watch. The ordinary link
+// remains usable with scripts disabled or a modified click.
+function initDemoTrailer() {
+  const trigger = document.querySelector('[data-youtube-trailer]');
+  if (!trigger) return;
+  trigger.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    const player = document.createElement('iframe');
+    player.title = 'BATATA! Spud Royale official web demo trailer';
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.width = '1280';
+    player.height = '720';
+    player.src = 'https://www.youtube-nocookie.com/embed/gZGsa-2pP0w?autoplay=1&rel=0&playsinline=1';
+    trigger.replaceWith(player);
+    player.focus();
+  });
 }
